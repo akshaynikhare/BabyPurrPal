@@ -1,3 +1,5 @@
+<p align="center"><img src="icon.png" width="180" alt="BabyPurrPal icon: a puppy and a kitten leaning on a lilac cushion"></p>
+
 # BabyPurrPal
 
 An ad-free, offline talking-pet game for babies and toddlers. An original cat, dog or bunny lives in a cozy pastel room. It listens to your baby and repeats their coos and babble in a cute, higher voice. Tapping the pet's ears, cheeks, mouth, belly or paws gets a reaction, and each pet has three toys.

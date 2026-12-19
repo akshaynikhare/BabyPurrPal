@@ -37,7 +37,7 @@ godot --headless --path . --quit-after 120            # run main scene ~2 s head
 ## Folders and ownership
 | Path | Owner |
 |---|---|
-| `project.godot`, `export_presets.cfg`, `autoload/`, `docs/`, `icon.svg`, `scenes/main.tscn` (until Phase 2) | orchestrator |
+| `project.godot`, `export_presets.cfg`, `autoload/`, `docs/`, `icon.png`, `scenes/main.tscn` (until Phase 2) | orchestrator |
 | `scripts/talkback/`, `scenes/talkback/`, `tests/test_talkback_*.gd` | talk-back agent |
 | `tools/audio/`, `assets/audio/` | audio-assets agent |
 | `tools/blender/`, `assets/characters/` | 3D-pets agent |
